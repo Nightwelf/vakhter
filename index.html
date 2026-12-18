@@ -26,7 +26,6 @@
   <!-- Icons: Material Icons (Apache 2.0). -->
   <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></symbol>
-  <symbol id="i-shop" viewBox="0 0 24 24"><path d="M16 6V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H2v13c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6h-6zm-6-2h4v2h-4V4zM9 18V9l7.5 4L9 18z"/></symbol>
   <symbol id="i-store" viewBox="0 0 24 24"><path d="M20 4H4v2h16V4zm1 10v-2l-1-5H4l-1 5v2h1v6h10v-6h4v6h2v-6h1zm-9 4H6v-4h6v4z"/></symbol>
   <symbol id="i-contacts" viewBox="0 0 24 24"><path d="M20 0H4v2h16V0zM4 24h16v-2H4v2zM20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-8 2.75c1.24 0 2.25 1.01 2.25 2.25s-1.01 2.25-2.25 2.25S9.75 10.24 9.75 9 10.76 6.75 12 6.75zM17 17H7v-1.5c0-1.67 3.33-2.5 5-2.5s5 .83 5 2.5V17z"/></symbol>
   <symbol id="i-block" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zM4 12c0-4.42 3.58-8 8-8 1.85 0 3.55.63 4.9 1.69L5.69 16.9A7.902 7.902 0 0 1 4 12zm8 8c-1.85 0-3.55-.63-4.9-1.69L18.31 7.1A7.902 7.902 0 0 1 20 12c0 4.42-3.58 8-8 8z"/></symbol>
@@ -53,7 +52,7 @@
       <a href="#features">Возможности</a>
       <a href="#privacy">Приватность</a>
       <a href="#faq">Вопросы</a>
-      <a href="#beta">Тест</a>
+      <a href="#download">Скачать</a>
     </nav>
   </div>
 </header>
@@ -67,12 +66,9 @@
         <span class="eyebrow"><i><svg class="ic"><use href="#i-shield"/></svg></i>Для Android · без интернета</span>
         <h1>Звонят только <em>свои</em></h1>
         <p class="lead">Надоели «служба безопасности банка», опросы и роботы? Вахтёр сбрасывает звонки с номеров, которых нет в контактах, ещё до того, как телефон зазвонит. Знакомые, курьер и поликлиника дозваниваются как обычно.</p>
-        <!-- Not in the stores yet: swap in the real store links after publishing. -->
         <div class="stores">
-          <a class="store" aria-disabled="true"><svg class="ic"><use href="#i-shop"/></svg>
-            <span><small>Скоро в</small><b>Google Play</b></span></a>
-          <a class="store" aria-disabled="true"><svg class="ic"><use href="#i-store"/></svg>
-            <span><small>Скоро в</small><b>RuStore</b></span></a>
+          <a class="store" href="https://www.rustore.ru/catalog/app/ru.nightwelf.vakhter"><svg class="ic"><use href="#i-store"/></svg>
+            <span><small>Скачать в</small><b>RuStore</b></span></a>
         </div>
         <ul class="facts">
           <li><svg class="ic"><use href="#i-check"/></svg>Android 10+</li>
@@ -308,42 +304,14 @@
     </div>
   </section>
 
-  <section class="section" id="beta" style="padding-top:0">
-    <div class="wrap beta">
-      <div class="head reveal">
-        <span class="kicker">Тестирование</span>
-        <h2>Попробуйте Вахтёра <em>до релиза</em></h2>
-        <p>Оставьте почту Google-аккаунта&nbsp;— пришлю приглашение в&nbsp;закрытый тест.</p>
-        <ul class="facts">
-          <li><svg class="ic"><use href="#i-check"/></svg>Сборки через Google Play</li>
-          <li><svg class="ic"><use href="#i-check"/></svg>Android 10+</li>
-          <li><svg class="ic"><use href="#i-check"/></svg>Почта&nbsp;— только для приглашения</li>
-        </ul>
-      </div>
-
-      <form class="card beta-form reveal" id="beta-form">
-        <input type="hidden" name="app" value="vakhter">
-        <label><span>Почта</span><input type="email" name="email" required maxlength="200" autocomplete="email" placeholder="name@gmail.com"></label>
-        <label><span>Устройство <small>необязательно</small></span><input name="device" maxlength="100" placeholder="Pixel 7, Android 14"></label>
-        <label><span>Комментарий <small>необязательно</small></span><textarea name="comment" maxlength="1000" rows="3"></textarea></label>
-        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button type="submit">Запросить доступ</button>
-        <span class="beta-status" role="status" aria-live="polite"></span>
-      </form>
-    </div>
-  </section>
-
-  <section class="final">
+  <section class="final" id="download">
     <div class="wrap">
       <div class="island reveal">
         <img src="assets/favicon.svg" alt="" width="96" height="96">
         <h2>Телефон звонит, <em>когда нужно</em></h2>
-        <p>Скоро в Google Play и RuStore.</p>
         <div class="stores">
-          <a class="store" aria-disabled="true"><svg class="ic"><use href="#i-shop"/></svg>
-            <span><small>Скоро в</small><b>Google Play</b></span></a>
-          <a class="store" aria-disabled="true"><svg class="ic"><use href="#i-store"/></svg>
-            <span><small>Скоро в</small><b>RuStore</b></span></a>
+          <a class="store" href="https://www.rustore.ru/catalog/app/ru.nightwelf.vakhter"><svg class="ic"><use href="#i-store"/></svg>
+            <span><small>Скачать в</small><b>RuStore</b></span></a>
         </div>
       </div>
     </div>
